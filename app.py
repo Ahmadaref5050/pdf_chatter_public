@@ -77,7 +77,7 @@ with st.sidebar:
                     genai.configure(api_key=api_key)
                     st.session_state.api_key_configured = True
                     st.success("API Key configured! Refreshing...", icon="✅")
-                    st.experimental_rerun()
+                    st.rerun()
                 except Exception as e:
                     st.error(f"API Key configuration failed: {e}", icon="❌")
             else:
